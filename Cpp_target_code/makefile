@@ -1,0 +1,30 @@
+PROGRAM = main
+
+SRCS = code_objects/after_run_loihi_neurongroup_1_spike_thresholder_codeobject.cpp code_objects/after_run_loihi_neurongroup_2_spike_thresholder_codeobject.cpp code_objects/before_run_loihi_synapses_1_post_push_spikes.cpp code_objects/before_run_loihi_synapses_1_pre_push_spikes.cpp code_objects/before_run_loihi_synapses_2_post_push_spikes.cpp code_objects/before_run_loihi_synapses_2_pre_push_spikes.cpp code_objects/before_run_loihi_synapses_3_pre_push_spikes.cpp code_objects/before_run_loihi_synapses_4_pre_push_spikes.cpp code_objects/loihi_neurongroup_1_spike_resetter_codeobject.cpp code_objects/loihi_neurongroup_1_spike_thresholder_codeobject.cpp code_objects/loihi_neurongroup_1_stateupdater_codeobject.cpp code_objects/loihi_neurongroup_2_spike_resetter_codeobject.cpp code_objects/loihi_neurongroup_2_spike_thresholder_codeobject.cpp code_objects/loihi_neurongroup_2_stateupdater_codeobject.cpp code_objects/loihi_spikegeneratorgroup_1_codeobject.cpp code_objects/loihi_spikegeneratorgroup_2_codeobject.cpp code_objects/loihi_spikemonitor_1_codeobject.cpp code_objects/loihi_spikemonitor_codeobject.cpp code_objects/loihi_synapses_1_post_codeobject.cpp code_objects/loihi_synapses_1_post_push_spikes.cpp code_objects/loihi_synapses_1_pre_codeobject_1.cpp code_objects/loihi_synapses_1_pre_push_spikes.cpp code_objects/loihi_synapses_1_stateupdater_codeobject.cpp code_objects/loihi_synapses_1_subexpression_update_codeobject.cpp code_objects/loihi_synapses_1_synapses_create_array_codeobject.cpp code_objects/loihi_synapses_2_post_codeobject.cpp code_objects/loihi_synapses_2_post_push_spikes.cpp code_objects/loihi_synapses_2_pre_codeobject.cpp code_objects/loihi_synapses_2_pre_push_spikes.cpp code_objects/loihi_synapses_2_stateupdater_codeobject.cpp code_objects/loihi_synapses_2_subexpression_update_codeobject.cpp code_objects/loihi_synapses_2_synapses_create_array_codeobject.cpp code_objects/loihi_synapses_3_pre_codeobject.cpp code_objects/loihi_synapses_3_pre_push_spikes.cpp code_objects/loihi_synapses_3_stateupdater_codeobject.cpp code_objects/loihi_synapses_3_synapses_create_array_codeobject.cpp code_objects/loihi_synapses_4_pre_codeobject.cpp code_objects/loihi_synapses_4_pre_push_spikes.cpp code_objects/loihi_synapses_4_stateupdater_codeobject.cpp code_objects/loihi_synapses_4_synapses_create_array_codeobject.cpp main.cpp network.cpp objects.cpp run.cpp synapses_classes.cpp
+H_SRCS = brianlib/clocks.h brianlib/common_math.h brianlib/dynamic_array.h code_objects/after_run_loihi_neurongroup_1_spike_thresholder_codeobject.h code_objects/after_run_loihi_neurongroup_2_spike_thresholder_codeobject.h code_objects/before_run_loihi_synapses_1_post_push_spikes.h code_objects/before_run_loihi_synapses_1_pre_push_spikes.h code_objects/before_run_loihi_synapses_2_post_push_spikes.h code_objects/before_run_loihi_synapses_2_pre_push_spikes.h code_objects/before_run_loihi_synapses_3_pre_push_spikes.h code_objects/before_run_loihi_synapses_4_pre_push_spikes.h code_objects/loihi_neurongroup_1_spike_resetter_codeobject.h code_objects/loihi_neurongroup_1_spike_thresholder_codeobject.h code_objects/loihi_neurongroup_1_stateupdater_codeobject.h code_objects/loihi_neurongroup_2_spike_resetter_codeobject.h code_objects/loihi_neurongroup_2_spike_thresholder_codeobject.h code_objects/loihi_neurongroup_2_stateupdater_codeobject.h code_objects/loihi_spikegeneratorgroup_1_codeobject.h code_objects/loihi_spikegeneratorgroup_2_codeobject.h code_objects/loihi_spikemonitor_1_codeobject.h code_objects/loihi_spikemonitor_codeobject.h code_objects/loihi_synapses_1_post_codeobject.h code_objects/loihi_synapses_1_post_push_spikes.h code_objects/loihi_synapses_1_pre_codeobject_1.h code_objects/loihi_synapses_1_pre_push_spikes.h code_objects/loihi_synapses_1_stateupdater_codeobject.h code_objects/loihi_synapses_1_subexpression_update_codeobject.h code_objects/loihi_synapses_1_synapses_create_array_codeobject.h code_objects/loihi_synapses_2_post_codeobject.h code_objects/loihi_synapses_2_post_push_spikes.h code_objects/loihi_synapses_2_pre_codeobject.h code_objects/loihi_synapses_2_pre_push_spikes.h code_objects/loihi_synapses_2_stateupdater_codeobject.h code_objects/loihi_synapses_2_subexpression_update_codeobject.h code_objects/loihi_synapses_2_synapses_create_array_codeobject.h code_objects/loihi_synapses_3_pre_codeobject.h code_objects/loihi_synapses_3_pre_push_spikes.h code_objects/loihi_synapses_3_stateupdater_codeobject.h code_objects/loihi_synapses_3_synapses_create_array_codeobject.h code_objects/loihi_synapses_4_pre_codeobject.h code_objects/loihi_synapses_4_pre_push_spikes.h code_objects/loihi_synapses_4_stateupdater_codeobject.h code_objects/loihi_synapses_4_synapses_create_array_codeobject.h network.h objects.h run.h synapses_classes.h
+OBJS = ${SRCS:.cpp=.o}
+OBJS := ${OBJS:.c=.o}
+OPTIMISATIONS = -I"/home/veronica/projects/NrOfIslandsSNN/env/include" -w -O3 -ffast-math -fno-finite-math-only -march=native -std=c++11
+CXXFLAGS = -c -Wno-write-strings $(OPTIMISATIONS) -I. -fopenmp -g -DDEBUG
+LFLAGS = -fopenmp -L"/home/veronica/projects/NrOfIslandsSNN/env/lib" -Wl,-R"/home/veronica/projects/NrOfIslandsSNN/env/lib" -g
+DEPS = make.deps
+
+all: $(PROGRAM)
+
+.PHONY: all clean
+
+$(PROGRAM): $(OBJS) $(DEPS) makefile
+	$(CXX) $(OBJS) -o $(PROGRAM) $(LFLAGS)
+
+clean:
+	rm $(OBJS) $(PROGRAM) $(DEPS)
+
+make.deps: $(SRCS) $(H_SRCS)
+	$(CXX) $(CXXFLAGS) -MM $(SRCS) > make.deps
+	
+ifneq ($(wildcard $(DEPS)), )
+include $(DEPS)
+endif
+
+%.o : %.cpp makefile
+	$(CXX) $(CXXFLAGS) $< -o $@

@@ -1,0 +1,7 @@
+#ifndef _INCLUDED_loihi_synapses_1_post_push_spikes
+#define _INCLUDED_loihi_synapses_1_post_push_spikes
+
+void _run_loihi_synapses_1_post_push_spikes();
+
+
+#endif

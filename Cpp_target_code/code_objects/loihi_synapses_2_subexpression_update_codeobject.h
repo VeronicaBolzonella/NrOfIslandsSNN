@@ -1,0 +1,7 @@
+#ifndef _INCLUDED_loihi_synapses_2_subexpression_update_codeobject
+#define _INCLUDED_loihi_synapses_2_subexpression_update_codeobject
+
+void _run_loihi_synapses_2_subexpression_update_codeobject();
+
+
+#endif

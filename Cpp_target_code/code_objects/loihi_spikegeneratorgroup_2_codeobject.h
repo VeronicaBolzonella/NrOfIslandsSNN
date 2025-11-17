@@ -1,0 +1,7 @@
+#ifndef _INCLUDED_loihi_spikegeneratorgroup_2_codeobject
+#define _INCLUDED_loihi_spikegeneratorgroup_2_codeobject
+
+void _run_loihi_spikegeneratorgroup_2_codeobject();
+
+
+#endif

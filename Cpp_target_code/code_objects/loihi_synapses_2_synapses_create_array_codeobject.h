@@ -1,0 +1,7 @@
+#ifndef _INCLUDED_loihi_synapses_2_synapses_create_array_codeobject
+#define _INCLUDED_loihi_synapses_2_synapses_create_array_codeobject
+
+void _run_loihi_synapses_2_synapses_create_array_codeobject();
+
+
+#endif

@@ -1,0 +1,7 @@
+#ifndef _INCLUDED_loihi_neurongroup_2_stateupdater_codeobject
+#define _INCLUDED_loihi_neurongroup_2_stateupdater_codeobject
+
+void _run_loihi_neurongroup_2_stateupdater_codeobject();
+
+
+#endif

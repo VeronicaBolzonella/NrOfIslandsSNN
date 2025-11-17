@@ -1,0 +1,7 @@
+#ifndef _INCLUDED_loihi_neurongroup_2_spike_thresholder_codeobject
+#define _INCLUDED_loihi_neurongroup_2_spike_thresholder_codeobject
+
+void _run_loihi_neurongroup_2_spike_thresholder_codeobject();
+
+
+#endif

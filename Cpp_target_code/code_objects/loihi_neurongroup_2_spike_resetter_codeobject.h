@@ -1,0 +1,7 @@
+#ifndef _INCLUDED_loihi_neurongroup_2_spike_resetter_codeobject
+#define _INCLUDED_loihi_neurongroup_2_spike_resetter_codeobject
+
+void _run_loihi_neurongroup_2_spike_resetter_codeobject();
+
+
+#endif
